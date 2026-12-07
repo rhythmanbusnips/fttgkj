@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+
+# research 产物：默认不入库，仅放开 real_portfolio 的 REPORT.md 与 csv 结果
+research/real_portfolio/*
+!research/real_portfolio/REPORT.md
+!research/real_portfolio/*.csv
